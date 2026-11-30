@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Manual do Expositor euVou - V03",
+  "description": "Gestão de Expositores, Prestadores e Manuais para eventos euVou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
